@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --font-ui: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* El texto del fallo usa serif para mayor legibilidad */
+.fallo-body-text {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  line-height: 1.9;
+  color: #2a2a2a;
+}
+
+.fallos-results-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+  .fallos-results-grid {
+    grid-template-columns: 300px 1fr;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+.access-card-home:hover {
+  border-color: #0072bb !important;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
+}
+
+.access-card-home:hover .access-card-icon,
+.access-card-home:hover .access-card-cta {
+  color: #0072bb !important;
+}
+
+button {
+  cursor: pointer;
+}
